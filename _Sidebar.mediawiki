@@ -1,0 +1,4 @@
+;Navigation
+<hr>
+:[[Main Page]]
+:[https://github.com/XGProyect/XG-Proyect-v3.x.x/wiki/Main-Page/_history Recent changes]
