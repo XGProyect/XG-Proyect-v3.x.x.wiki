@@ -1,4 +1,10 @@
-;Navigation
+;NAVIGATION
 <hr>
 :[[Main Page]]
 :[https://github.com/XGProyect/XG-Proyect-v3.x.x/wiki/Main-Page/_history Recent changes]
+;GENERAL XGP DEVELOPMENT
+<hr>
+;XGP 3.0.X
+<hr>
+;LANGUAGES
+<hr>
