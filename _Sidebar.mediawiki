@@ -10,6 +10,9 @@
 ;XGP 3.0.X
 <hr>
 :[[Overview]]
+:[[Install]]
+:[[Update]]
 ;LANGUAGES
 <hr>
 :[[English (English)]]
+:[[French (Français)]]
