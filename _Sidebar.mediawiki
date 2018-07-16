@@ -16,3 +16,4 @@
 <hr>
 :[[English (English)]]
 :[[French (Français)]]
+:[[Spanish (Español)]]
