@@ -15,4 +15,4 @@
 ;LANGUAGES
 <hr>
 :[[How to create or edit a Language file]]
-:[[How to include language files into your project]]
+:[[How to include and use language files into your project]]
