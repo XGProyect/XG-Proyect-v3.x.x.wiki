@@ -30,12 +30,12 @@ Our last step is to use the just created and loaded file. There are a few ways t
 $this->langs->language; // store it into a variable to use it
 ```
 
-### Get a single language line (recommended option)
+### Get a single language line (recommended)
 ```
 $this->langs->line('language_line');
 ```
 
-### Get a single language line (alternative option)
+### Get a single language line (alternative)
 ```
 $this->langs->language['language_line'];
 ```
