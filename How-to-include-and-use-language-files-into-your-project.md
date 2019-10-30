@@ -22,3 +22,20 @@ class MyClass extends Controller
 ```
 Notice that you won't need to add _lang.php, that will be done for you. Just be sure that your file name matches the file that you created under application/languages. In this case **my_language_file**_lang.php
 
+## How to use a language file
+Our last step is to use the just created and loaded file. There are a few ways that you can do it.
+
+### Get all language lines
+```
+$this->langs->language; // store it into a variable to use it
+```
+
+### Get a single language line (recommended option)
+```
+$this->langs->line('language_line');
+```
+
+### Get a single language line (alternative option)
+```
+$this->langs->language['language_line'];
+```
