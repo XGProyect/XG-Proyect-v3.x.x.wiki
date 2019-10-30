@@ -16,5 +16,5 @@ $lang = [
 Always start your files with **<?php** and end them with a comment specifying the language name and an empty line
 
 
-This document is valid as of **30 October 2019**
-Valid from v3.1.0 Beta 3
+This document is valid as of: **30 October 2019** 
+Valid as of: **v3.1.0 Beta 3**
