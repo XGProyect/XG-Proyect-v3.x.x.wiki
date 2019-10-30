@@ -4,15 +4,5 @@
 :[https://github.com/XGProyect/XG-Proyect-v3.x.x/wiki/Main-Page/_history Recent changes]
 ;GENERAL XGP DEVELOPMENT
 <hr>
-:[[Getting Started]]
-:[[Git]]
-:[[Coding guidelines]]
-;XGP 3.0.X
-<hr>
-:[[Overview]]
-:[[Install]]
-:[[Update]]
-;LANGUAGES
-<hr>
 :[[How to create or edit a Language file]]
 :[[How to include and use language files into your project]]
