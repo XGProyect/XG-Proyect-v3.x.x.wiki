@@ -1,9 +1,8 @@
-Unfortunately the v3.0.4 package was released with an issue that won't allow you properly to update to any version that comes after it.
+Unfortunately the v3.0.4 package was released with an issue that won't allow you to properly update to any version that comes after it.
 
 There are two ways to solve it:
 
 ## Fist option
-
 1. Go to root_directory/public/install/update
 2. Open update_301.php
 3. Delete everything in the file, leave it empty.
