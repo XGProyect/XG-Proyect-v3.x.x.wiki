@@ -24,7 +24,7 @@ Notice that you won't need to add _lang.php, that will be done for you. Just be 
 
 You can load a single language file or multiple passing an array.
 
-`parent::loadLang(['language_file_one', 'language_file_two']);`
+```parent::loadLang(['language_file_one', 'language_file_two']);```
 
 ## How to use a language file
 Our last step is to use the just created and loaded file. There are a few ways that you can do it.
