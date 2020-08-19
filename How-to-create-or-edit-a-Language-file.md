@@ -8,7 +8,11 @@ Language files must always follow this format
 <?php
 $lang = [
     // a comment 
-   'language_line' => 'This is a language line',
+    'language_line' => 'This is a language line',
+    'two_dimensional_langs' => [
+        'line_one' => 'Line one',
+        'line_two' => 'Second line',
+    ],
 ];
 
 /* end of my_language_lang.php */
@@ -17,4 +21,5 @@ Always start your files with **<?php** and end them with a comment specifying th
 
 
 This document is valid as of: **30 October 2019**  
-Valid as of: **v3.1.0 Beta 3**
+Valid as of: **v3.1.0 Beta 3**  
+Last update: **19 August 2020**  
