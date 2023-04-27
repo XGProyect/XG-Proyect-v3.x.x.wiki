@@ -15,11 +15,10 @@ $lang = [
     ],
 ];
 
-/* end of my_language_lang.php */
 ```
-Always start your files with **<?php** and end them with a comment specifying the language name and an empty line
+Always start your files with **<?php** and end them with an empty line
 
 
 This document is valid as of: **30 October 2019**  
 Valid as of: **v3.1.0 Beta 3**  
-Last update: **19 August 2020**  
+Last update: **27 April 2023**  
