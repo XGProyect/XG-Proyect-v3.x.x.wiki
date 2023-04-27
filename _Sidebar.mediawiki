@@ -1,8 +1,0 @@
-;NAVIGATION
-<hr>
-:[[Main Page]]
-:[https://github.com/XGProyect/XG-Proyect-v3.x.x/wiki/Main-Page/_history Recent changes]
-;GENERAL XGP DEVELOPMENT
-<hr>
-:[[How to create or edit a Language file]]
-:[[How to include and use language files into your project]]
